@@ -4,7 +4,8 @@ from .models import Service, Promotion, Booking, Payment, Review, Contact
 
 QUAN_NOI_THANH = [
     'Hoàn Kiếm', 'Đống Đa', 'Hai Bà Trưng', 'Ba Đình',
-    'Tây Hồ', 'Cầu Giấy', 'Thanh Xuân', 'Hoàng Mai', 'Long Biên'
+    'Tây Hồ', 'Cầu Giấy', 'Thanh Xuân', 'Hoàng Mai', 'Long Biên',
+    'Hà Đông', 'Sơn Tây', 'Đông Anh', 'Gia Lâm', 'Mê Linh',
 ]
 
 
